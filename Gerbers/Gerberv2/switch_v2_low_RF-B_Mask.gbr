@@ -1,0 +1,29 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,8.0.9-8.0.9-0~ubuntu22.04.1*%
+%TF.CreationDate,2025-09-07T19:27:08-04:00*%
+%TF.ProjectId,switch_v2_low_RF,73776974-6368-45f7-9632-5f6c6f775f52,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Soldermask,Bot*%
+%TF.FilePolarity,Negative*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 8.0.9-8.0.9-0~ubuntu22.04.1) date 2025-09-07 19:27:08*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%ADD10C,5.300000*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,H3*%
+X19450000Y-132750000D03*
+%TD*%
+%TO.C,H1*%
+X19450000Y-19000000D03*
+%TD*%
+%TO.C,H4*%
+X70500000Y-132750000D03*
+%TD*%
+%TO.C,H2*%
+X70500000Y-19000000D03*
+%TD*%
+M02*

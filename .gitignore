@@ -1,0 +1,23 @@
+# KiCad temporary files
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+*.sch-bak
+*-backups
+*-cache.lib
+*-rescue.lib
+*-rescue.dcm
+fp-info-cache
+
+# Build outputs
+*.step
+*.wrl
+gerbers/
+*.zip
+
+# OS generated files
+.DS_Store
+Thumbs.db

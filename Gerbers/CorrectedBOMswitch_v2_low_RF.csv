@@ -1,0 +1,16 @@
+Reference,Value,Datasheet,Footprint,Qty,DNP
+"C1,C3,C6,C12,C13,C14,C15","47n, 50v",~,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,7,
+"C2,C4,C5,C7,C10,C16,C17","47u, 25v",~,Capacitor_SMD:C_1206_3216Metric,7,
+"C8,C9,C11","10u, 16v",~,Capacitor_SMD:C_0805_2012Metric,3,
+"J1,J2",DNP,https://www.we-online.com/components/products/datasheet/6100xx18221.pdf,Connector_PinHeader_2.54mm:PinHeader_1x24_P2.54mm_Vertical_SMD_Pin1Right,0,X
+J3,DNP,~,Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Vertical_SMD,0,X
+"MP1,MP2,MP3,MP7",DNP,,Library:7466205R,4,
+"Q1,Q4,Q5,Q6",DNP,PSMNR55-40SSHJ,Library:LFPAK88_SOT1235_NEX,4,
+"R1,R2,R10,R11",22r,~,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,4,
+"R5,R6",22r,,Resistor_SMD:R_0805_2012Metric,2,
+R3,365r +/- 1%,~,Resistor_SMD:R_0603_1608Metric,1,
+R4,121r  +/- 1%,~,Resistor_SMD:R_0603_1608Metric,1,
+"R7,R12,R13",2.2r,~,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,3,
+"U1,U3,U6,U7",DNP,https://www.analog.com/media/en/technical-documentation/data-sheets/ADuM4121-1-EP.pdf,Package_SO:SSO-8_6.8x5.9mm_P1.27mm_Clearance7mm,0,X
+"U2,U4",DNP,https://www.haloelectronics.com/pdf/dc-converter-1w2w.pdf,Library:PBT01F_single,0,X
+U5,DNP,https://www.mouser.com/datasheet/2/609/1117fd-2953685.pdf,Package_TO_SOT_SMD:SOT-223-3_TabPin2,0,X
